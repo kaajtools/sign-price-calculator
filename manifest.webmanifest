@@ -1,0 +1,29 @@
+{
+ "name": "Sign Price Calculator",
+ "short_name": "Sign Price",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#EEF2EF",
+ "theme_color": "#0F4F3F",
+ "description": "See how many signs fit on the sheet, your cost and the price to charge.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

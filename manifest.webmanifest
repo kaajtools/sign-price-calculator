@@ -5,8 +5,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#EEF2EF",
- "theme_color": "#0F4F3F",
+ "background_color": "#0F4F3F",
+ "theme_color": "#0B3F32",
  "description": "See how many signs fit on the sheet, your cost and the price to charge.",
  "icons": [
   {
@@ -24,6 +24,65 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  }
+ ],
+ "categories": [
+  "business",
+  "productivity",
+  "utilities"
+ ],
+ "orientation": "any",
+ "lang": "en",
+ "shortcuts": [
+  {
+   "name": "New price",
+   "url": "./#calc",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Your quote",
+   "url": "./#quote",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "shot-phone-1.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "See how many fit and what to charge"
+  },
+  {
+   "src": "shot-phone-2.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Paste a message, get the prices"
+  },
+  {
+   "src": "shot-phone-3.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Make a quote"
+  },
+  {
+   "src": "shot-wide.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "On a computer"
   }
  ]
 }

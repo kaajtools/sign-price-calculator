@@ -18,4 +18,5 @@ export async function read(req,env){const on=!!(env.AI&&env.QUOTA);if(req.method
   await env.QUOTA.put(id,String(used+1),{expirationTtl:60*60*24*40});
   try{const items=await ask(env,text,units);return J({items,left:LIMIT-used-1})}
   catch(e){await env.QUOTA.put(id,String(used),{expirationTtl:60*60*24*40});return J({error:"AI could not read it. Try the normal finder."},502)}}
-export default{async fetch(req,env){if(new URL(req.url).pathname=="/api/read")return read(req,env);return env.ASSETS.fetch(req)}};
+const SAFE={"x-content-type-options":"nosniff","referrer-policy":"strict-origin-when-cross-origin","permissions-policy":"camera=(), microphone=(), geolocation=()","content-security-policy":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src 'self' https://api.gumroad.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"};
+export default{async fetch(req,env){if(new URL(req.url).pathname=="/api/read")return read(req,env);const r=await env.ASSETS.fetch(req),o=new Response(r.body,r);for(const k in SAFE)o.headers.set(k,SAFE[k]);return o}};

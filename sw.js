@@ -1,4 +1,4 @@
-const C="sign-v8",F=["./","privacy.html","manifest.webmanifest","icon-192.png","icon-512.png"];
+const C="sign-v10",F=["./","privacy.html","manifest.webmanifest","icon-192.png","icon-512.png"];
 // a copy without the "redirected" mark, which browsers refuse to open with no internet
 const clean=async r=>new Response(await r.blob(),{status:200,headers:{"content-type":r.headers.get("content-type")||"text/html"}});
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(F.map(async u=>{const r=await fetch(u,{cache:"reload"});if(!r.ok)throw Error(u);await c.put(u,await clean(r))}))));self.skipWaiting()});

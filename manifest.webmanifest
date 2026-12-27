@@ -1,7 +1,7 @@
 {
  "name": "Sign Price Calculator",
  "short_name": "Sign Price",
- "id": "./",
+ "id": "/",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
